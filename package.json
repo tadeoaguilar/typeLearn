@@ -1,0 +1,23 @@
+{
+  "name": "typelearn",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TypeScript Zero-to-Hero: a hands-on curriculum for mastering the TypeScript type system.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:types": "vitest run --typecheck",
+    "verify": "npm run typecheck && npm run test && npm run test:types",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.18.0",
+    "@types/node": "^26.1.1",
+    "eslint": "^9.18.0",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.20.0",
+    "vitest": "^3.0.4"
+  }
+}
